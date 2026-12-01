@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 reports/
 *.csv
+
+# Secrets and runtime output -- never commit
+.env
+logs/
